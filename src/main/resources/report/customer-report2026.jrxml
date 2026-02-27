@@ -1,0 +1,182 @@
+<!-- Created with Jaspersoft Studio version 7.0.3.final using JasperReports Library version 7.0.3-41034ca841d452f3305ba55b9042260aaa1ab5dd  -->
+<jasperReport name="customer-report2026" language="java" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="7f9b6eeb-9bc0-4732-929a-095193e4724a">
+	<property name="com.jaspersoft.studio.data.sql.tables" value=""/>
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="Mysql"/>
+	<query language="SQL"><![CDATA[SELECT * FROM customer]]></query>
+	<field name="CustID" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="CustID"/>
+		<property name="com.jaspersoft.studio.field.label" value="CustID"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="customer"/>
+	</field>
+	<field name="CustTitle" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="CustTitle"/>
+		<property name="com.jaspersoft.studio.field.label" value="CustTitle"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="customer"/>
+	</field>
+	<field name="CustName" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="CustName"/>
+		<property name="com.jaspersoft.studio.field.label" value="CustName"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="customer"/>
+	</field>
+	<field name="DOB" class="java.sql.Date">
+		<property name="com.jaspersoft.studio.field.name" value="DOB"/>
+		<property name="com.jaspersoft.studio.field.label" value="DOB"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="customer"/>
+	</field>
+	<field name="salary" class="java.math.BigDecimal">
+		<property name="com.jaspersoft.studio.field.name" value="salary"/>
+		<property name="com.jaspersoft.studio.field.label" value="salary"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="customer"/>
+	</field>
+	<field name="CustAddress" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="CustAddress"/>
+		<property name="com.jaspersoft.studio.field.label" value="CustAddress"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="customer"/>
+	</field>
+	<field name="City" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="City"/>
+		<property name="com.jaspersoft.studio.field.label" value="City"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="customer"/>
+	</field>
+	<field name="Province" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="Province"/>
+		<property name="com.jaspersoft.studio.field.label" value="Province"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="customer"/>
+	</field>
+	<field name="PostalCode" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="PostalCode"/>
+		<property name="com.jaspersoft.studio.field.label" value="PostalCode"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="customer"/>
+	</field>
+	<group name="CustID">
+		<expression><![CDATA[$F{CustID}]]></expression>
+	</group>
+	<group name="CustTitle">
+		<expression><![CDATA[$F{CustTitle}]]></expression>
+	</group>
+	<group name="CustName">
+		<expression><![CDATA[$F{CustName}]]></expression>
+	</group>
+	<group name="DOB">
+		<expression><![CDATA[$F{DOB}]]></expression>
+	</group>
+	<group name="salary">
+		<expression><![CDATA[$F{salary}]]></expression>
+	</group>
+	<group name="CustAddress">
+		<expression><![CDATA[$F{CustAddress}]]></expression>
+	</group>
+	<group name="City">
+		<expression><![CDATA[$F{City}]]></expression>
+	</group>
+	<group name="Province">
+		<expression><![CDATA[$F{Province}]]></expression>
+	</group>
+	<group name="PostalCode">
+		<expression><![CDATA[$F{PostalCode}]]></expression>
+	</group>
+	<background splitType="Stretch"/>
+	<title height="99" splitType="Stretch">
+		<element kind="staticText" uuid="e31083b3-8fff-4148-8260-42b8784397d6" x="138" y="10" width="183" height="30" fontSize="22.0" bold="true" italic="true" underline="false">
+			<text><![CDATA[Customer Report]]></text>
+		</element>
+		<element kind="textField" uuid="caab074f-ffe0-4e35-8476-1bdec070b61c" x="467" y="-9" width="100" height="19" pattern="MMMMM dd, yyyy">
+			<expression><![CDATA[new java.util.Date()]]></expression>
+		</element>
+		<element kind="textField" uuid="24005846-9196-4dae-a4d6-1fb5520df079" x="467" y="10" width="86" height="20" pattern="HH:mm">
+			<expression><![CDATA[new java.util.Date()]]></expression>
+		</element>
+		<element kind="textField" uuid="c87cc331-ac02-4b95-9b28-9f4ec2026f35" x="325" y="15" width="100" height="23" fontSize="17.0" pattern=" yyyy">
+			<expression><![CDATA[new java.util.Date()]]></expression>
+		</element>
+		<element kind="staticText" uuid="c52b0aa1-cf9a-46a3-ae7a-8cbc11932cde" x="176" y="45" width="252" height="20" fontSize="12.0">
+			<text><![CDATA[Thogakade / No.10,Keselwatta,Panadura]]></text>
+		</element>
+	</title>
+	<pageHeader height="35" splitType="Stretch"/>
+	<columnHeader height="32" splitType="Stretch">
+		<element kind="staticText" uuid="50213078-4fa7-4419-8f17-4f5130dafd9c" x="0" y="0" width="60" height="30">
+			<text><![CDATA[CustID]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="4e994d53-76ba-4d97-b334-a0ed0d821b01"/>
+		</element>
+		<element kind="staticText" uuid="accb7f54-93ee-48d9-aba4-8c4825601315" x="50" y="0" width="55" height="30">
+			<text><![CDATA[CustTitle]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="251f119e-a692-4ed2-8590-797e50b16edc"/>
+		</element>
+		<element kind="staticText" uuid="e667f084-7375-4a20-beda-6bea4f818a3e" x="101" y="0" width="55" height="30">
+			<text><![CDATA[CustName]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="823cf231-186d-4015-be5d-cec3aef9b691"/>
+		</element>
+		<element kind="staticText" uuid="e86bf33b-9ea6-4098-baca-1078e34d0dcb" x="174" y="0" width="55" height="30">
+			<text><![CDATA[DOB]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="0821ad8d-3aa0-4e74-8bad-6246873f570e"/>
+		</element>
+		<element kind="staticText" uuid="b37c909c-8e4f-4b88-870b-ec4e32dd0b9e" x="231" y="0" width="55" height="30">
+			<text><![CDATA[salary]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="68efb5e3-6d67-4cf1-9be9-271f91d1ccf6"/>
+		</element>
+		<element kind="staticText" uuid="1431e6fe-a1db-43b5-a52b-8e6260317a79" x="292" y="0" width="55" height="30">
+			<text><![CDATA[CustAddress]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="dbac0c60-2220-42a8-abef-c3297c5b90af"/>
+		</element>
+		<element kind="staticText" uuid="733b0b01-3bfc-4c33-ada2-ac942b07f9e6" x="363" y="0" width="55" height="30">
+			<text><![CDATA[City]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="ad9c2d61-f20c-4e11-83b1-89735ac7e24b"/>
+		</element>
+		<element kind="staticText" uuid="c4be72ed-a5f4-48ce-8b97-a39d44124d2c" x="425" y="0" width="55" height="30">
+			<text><![CDATA[Province]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="bb72225d-7e58-48cf-83b4-6f34a147e1d6"/>
+		</element>
+		<element kind="staticText" uuid="7bc6391a-0318-4fb4-8c42-bd882541f644" x="494" y="0" width="55" height="30">
+			<text><![CDATA[PostalCode]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="38783e2f-13fb-4b52-863d-9dd06dd251fa"/>
+		</element>
+	</columnHeader>
+	<detail>
+		<band height="43" splitType="Stretch">
+			<element kind="textField" uuid="af19a664-8cc2-4402-be58-9a4cf9f87e7d" x="0" y="0" width="60" height="30">
+				<expression><![CDATA[$F{CustID}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="4e994d53-76ba-4d97-b334-a0ed0d821b01"/>
+			</element>
+			<element kind="textField" uuid="7c08e267-4fde-4d1b-b6bf-202ec1978333" x="49" y="0" width="55" height="30">
+				<expression><![CDATA[$F{CustTitle}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="251f119e-a692-4ed2-8590-797e50b16edc"/>
+			</element>
+			<element kind="textField" uuid="5f227a96-3af8-4457-84ae-eaf504f0044f" x="101" y="0" width="55" height="30">
+				<expression><![CDATA[$F{CustName}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="823cf231-186d-4015-be5d-cec3aef9b691"/>
+			</element>
+			<element kind="textField" uuid="d6cb3821-436f-454e-8dd9-41d5c69cedff" x="174" y="0" width="55" height="30">
+				<expression><![CDATA[$F{DOB}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="0821ad8d-3aa0-4e74-8bad-6246873f570e"/>
+			</element>
+			<element kind="textField" uuid="7a78ce8e-8897-4dc6-9c56-4b5cc836274e" x="231" y="0" width="55" height="30">
+				<expression><![CDATA[$F{salary}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="68efb5e3-6d67-4cf1-9be9-271f91d1ccf6"/>
+			</element>
+			<element kind="textField" uuid="f1b6bba0-ab57-44b8-a556-684fe613e05f" x="292" y="0" width="55" height="30">
+				<expression><![CDATA[$F{CustAddress}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="dbac0c60-2220-42a8-abef-c3297c5b90af"/>
+			</element>
+			<element kind="textField" uuid="04059acc-f9e4-4074-ae81-4f9331aedb5d" x="363" y="0" width="55" height="30">
+				<expression><![CDATA[$F{City}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="ad9c2d61-f20c-4e11-83b1-89735ac7e24b"/>
+			</element>
+			<element kind="textField" uuid="0bf7a518-69b1-4920-bf31-28265eca3dfb" x="425" y="0" width="55" height="30">
+				<expression><![CDATA[$F{Province}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="bb72225d-7e58-48cf-83b4-6f34a147e1d6"/>
+			</element>
+			<element kind="textField" uuid="99e1e9fa-d88f-4f1d-b76a-546ea105ecf4" x="497" y="0" width="55" height="30">
+				<expression><![CDATA[$F{PostalCode}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="38783e2f-13fb-4b52-863d-9dd06dd251fa"/>
+			</element>
+		</band>
+	</detail>
+	<columnFooter height="45" splitType="Stretch"/>
+	<pageFooter height="54" splitType="Stretch"/>
+	<summary height="50" splitType="Stretch">
+		<element kind="staticText" uuid="cdcd8b09-66b4-435c-9e1b-8b6a4eacb4a9" x="230" y="20" width="100" height="30" fontSize="15.0" bold="true">
+			<text><![CDATA[Thank You...]]></text>
+		</element>
+	</summary>
+</jasperReport>
